@@ -11,8 +11,7 @@
 - Shitpost enjoyer.
 - Anime Openings listener.
 - Occasional player.
-
-
+- Spanish and English.
 
 
 ## 💻 Technologies
