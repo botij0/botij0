@@ -4,14 +4,13 @@
 
 ## 💫 About Me:
 
-<img align="right" width="180" height="180" alt="Low Cortisol" src="https://github.com/user-attachments/assets/7a57bc09-6495-4496-9bf8-bd27fd8d898f" />
+<img align="right" width="160" height="180" alt="Low Cortisol" src="https://github.com/user-attachments/assets/7a57bc09-6495-4496-9bf8-bd27fd8d898f" />
 
 - I say thanks to the AI.
 - Professional Larper.
 - Shitpost enjoyer.
 - Anime Openings listener.
 - Occasional player.
-
 
 
 
